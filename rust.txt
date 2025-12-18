@@ -1,0 +1,31 @@
+rust = [
+{
+        "material":"Wood",
+        "material":"Stone",
+        "material":"Metal-fragments",
+        "material": "High-quality-metal"
+},
+{
+        "biom":"Desert",
+        "biom":"Jungle",
+        "biom":"Deep-snow",
+        "biom":"Grasslands"
+},
+{
+        "server":"Werewolf-5x",
+        "server":"Werewolf-3x",
+        "server":"Werewolf-2x"
+}
+]
+
+
+lista = [{},{},{}]
+
+#print("\n",mylist1)
+
+biom = rust[0]["material"]
+material = rust[1]["biom"]
+#server = mylist1[2]["Werewolf-5x"]
+
+
+print("hello! this is! ", biom[0])
